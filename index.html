@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wedding of Mohit and Armanika</title>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<style>
+:root{--lilac:#c9a9e4;--pale:#f4eafb;--plum:#5b2161;--rose:#d96c9b;--gold:#b8903c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:linear-gradient(var(--pale),var(--lilac),var(--pale),var(--lilac));color:var(--plum);font:18px/1.8 'Tiro Devanagari Hindi',serif;text-align:center;overflow-x:hidden}
+h1,h2,.name{font-family:'Rozha One',serif;font-weight:400;line-height:1.5}
+h1,.name{font-size:clamp(2.4rem,12vw,3.8rem)}
+h2{font-size:2rem;margin-bottom:14px}
+section{max-width:520px;margin:auto;padding:52px 18px}
+.arch{border:6px double var(--gold);border-radius:260px 260px 14px 14px;background:#fffaff;padding:70px 16px 30px}
+#photo{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:260px 260px 14px 14px;border:6px double var(--gold);margin-top:18px}
+#cover{position:fixed;inset:0;z-index:5;overflow:hidden;transition:opacity 1s,visibility 1s;background:var(--pale)}
+.half{position:absolute;top:0;bottom:0;width:50.5%;background:repeating-linear-gradient(90deg,#b993da,#dcc3f0 40px,#b993da 80px);transition:transform 1.6s ease .7s}
+.l{left:0;border-right:3px solid var(--gold)}.r{right:0;border-left:3px solid var(--gold)}
+#om{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;font-size:1.4rem}
+#om b{font-size:6rem;color:var(--gold)}
+#tie{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;transition:opacity .7s}
+#tie button{border:0;background:none;color:var(--plum);font:1.2rem 'Tiro Devanagari Hindi',serif;cursor:pointer;animation:pulse 1.6s infinite}
+.open #tie{opacity:0;pointer-events:none}
+.open .l{transform:translateX(-102%)}.open .r{transform:translateX(102%)}
+#cover.gone{opacity:0;visibility:hidden}
+@keyframes pulse{50%{transform:scale(1.08)}}
+.petal{position:fixed;top:-20px;width:12px;height:16px;border-radius:80% 0 80% 0;pointer-events:none;z-index:6;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(70px,108vh) rotate(600deg)}}
+.wrap{position:relative;perspective:1200px}
+#doors{position:absolute;inset:0;display:flex;z-index:2;border:0;background:none;cursor:pointer;transition:visibility 1.6s}
+#doors i{flex:1;background:radial-gradient(circle,#e9d8f7,#b993da);border:5px double var(--gold);transition:transform 1.6s;transform-origin:left}
+#doors i+i{transform-origin:right}
+#doors span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:110px;height:110px;border-radius:50%;background:var(--plum);color:#fff;display:grid;place-items:center;font:1.3rem 'Rozha One',serif;transition:opacity .4s}
+#doors.go{visibility:hidden}
+#doors.go i{transform:rotateY(-105deg)}#doors.go i+i{transform:rotateY(105deg)}#doors.go span{opacity:0}
+#cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;background:#fffaff;border:6px solid var(--gold);border-radius:30px;padding:16px 10px}
+#cal .on{background:var(--rose);color:#fff;border-radius:50%;animation:pulse 1.4s infinite}
+#count{display:flex;justify-content:center;gap:22px;margin-top:20px;font-size:.95rem}
+#count b{display:block;font-size:2rem;font-weight:400}
+dl div{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--gold)}
+video{width:100%;border:5px double var(--gold);border-radius:12px;max-height:80vh}
+.js .rise{opacity:0;transform:translateY(40px);transition:1s}
+.js .rise.show{opacity:1;transform:none}
+#music{position:fixed;left:14px;bottom:14px;z-index:7;width:46px;height:46px;border-radius:50%;border:2px solid var(--gold);background:#fff;font-size:1.3rem;color:var(--plum)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.petal{display:none}}
+dl div{text-align:left;gap:12px;align-items:center}
+dt{font-size:1.4rem}dd{text-align:right;white-space:nowrap}
+dt small{display:block;font-size:.9rem}dt a{color:var(--rose)}
+</style>
+</head>
+<body>
+<div id="cover" hidden>
+  <div id="om"><b>ॐ</b>॥ श्री गणेशाय नमः ॥</div>
+  <div class="half l"></div><div class="half r"></div>
+  <div id="tie">
+    <p>Together with our families</p>
+    <p class="name">Mohit<br>&amp; Armanika</p>
+    <button type="button">
+      <svg width="130" height="190" viewBox="0 0 130 190" fill="none" stroke="#7a2a6e" stroke-width="5" stroke-linecap="round" aria-hidden="true">
+        <path d="M30 10 100 50 30 90 65 115M100 10 30 50 100 90 65 115M65 118C10 80 10 150 65 122C120 80 120 150 65 122M62 122 45 180M68 122 85 180"/>
+      </svg><br>Tap to open your invitation
+    </button>
+  </div>
+</div>
+
+<section>
+  <p>॥ श्री गणेशाय नमः ॥</p>
+  <h1>Mohit<br>&amp; Armanika</h1>
+  <p>are getting married<br>23 January 2027</p>
+  <img id="photo" src="couple.jpg" alt="Mohit and Armanika" onerror="this.remove()">
+</section>
+
+<section class="rise">
+  <h2>You’re Invited</h2>
+  <div class="wrap">
+    <button id="doors" type="button" hidden><i></i><i></i><span>Open</span></button>
+    <div class="arch">
+      <p>॥ जय बाबा काली वीर जी ॥<br>॥ जय माता दी ॥<br>॥ जय मल माता जी ॥</p>
+      <p>वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥</p>
+      <p>With the blessings of the Almighty,<br>we joyfully invite you and your family<br>to celebrate the wedding of</p>
+      <p class="name">Mohit</p>
+      <p>son of Smt. Kanchan Devi and<br>Shri Rajender Kumar (Raju)</p>
+      <p>&amp;</p>
+      <p class="name">Armanika</p>
+      <p>daughter of Smt. Neelam Sharma and<br>Shri Prem Sagar Ji<br> Katra, Vaishno Devi</p>
+    </div>
+  </div>
+</section>
+
+<section class="rise">
+  <h2>Mark Your Calendar</h2>
+  <p>January 2027</p>
+  <div id="cal"></div>
+  <div id="count"></div>
+</section>
+
+<section class="rise">
+  <h2>The Celebrations</h2>
+  <dl>
+    <div><dt>Satsang<small>Our Residence<br><a href="PASTE_HOME_MAP_LINK" target="_blank" rel="noopener">📍 View location</a></small></dt><dd>19 January<br>5:00 pm</dd></div>
+    <div><dt>Shagun<small>Our Residence<br><a href="PASTE_HOME_MAP_LINK" target="_blank" rel="noopener">📍 View location</a></small></dt><dd>22 January<br>11:00 am</dd></div>
+    <div><dt>Saant<small>Our Residence<br><a href="PASTE_HOME_MAP_LINK" target="_blank" rel="noopener">📍 View location</a></small></dt><dd>22 January<br>2:00 pm</dd></div>
+    <div><dt>Baraat<small>Ramada by Wyndham, Katra<br><a href="PASTE_RAMADA_MAP_LINK" target="_blank" rel="noopener">📍 View location</a></small></dt><dd>23 January<br>7:00 pm</dd></div>
+    <div><dt>Reception<small>Hotel New Ashok<br><a href="PASTE_ASHOK_MAP_LINK" target="_blank" rel="noopener">📍 View location</a></small></dt><dd>24 January<br>7:00 pm</dd></div>
+  </dl>
+</section>
+
+<section class="rise">
+  <h2>A Glimpse of Us</h2>
+  <video src="video.mp4" controls playsinline preload="metadata"></video>
+</section>
+
+<section class="rise">
+  <h2>We Look Forward to Seeing You</h2>
+  <p>Your presence and blessings will make<br>our joy complete.<br><br>With warm regards,<br>The Samotra family, relatives and friends</p>
+</section>
+
+<audio id="song" src="music.mp3" loop preload="auto"></audio>
+<button id="music" type="button" aria-label="Play or pause music">♫</button>
+
+<script>
+const $=id=>document.getElementById(id);
+const cover=$('cover'),song=$('song'),doors=$('doors');
+const play=()=>song.play().catch(()=>{});
+cover.hidden=doors.hidden=false;
+document.body.style.overflow='hidden';
+cover.querySelector('button').onclick=()=>{
+  play();
+  cover.classList.add('open');
+  for(let i=0;i<24;i++){
+    const p=document.createElement('span');
+    p.className='petal';
+    p.style.cssText=`left:${Math.random()*100}vw;background:${['#d96c9b','#b46ac0','#f3a6c4'][i%3]};animation-duration:${6+Math.random()*7}s;animation-delay:${Math.random()*5}s`;
+    document.body.appendChild(p);
+  }
+  setTimeout(()=>{cover.classList.add('gone');document.body.style.overflow=''},4200);
+};
+doors.onclick=()=>doors.classList.add('go');
+$('music').onclick=()=>song.paused?play():song.pause();
+song.onerror=()=>$('music').hidden=true;
+
+// 1 January 2027 is a Friday; the week starts on Monday
+let h=['Mo','Tu','We','Th','Fr','Sa','Su'].map(d=>`<b>${d}</b>`).join('')+'<span></span>'.repeat(4);
+for(let d=1;d<=31;d++)h+=`<span class="${[19,22,23,24].includes(d)?'on':''}">${d}</span>`;
+$('cal').innerHTML=h;
+
+function tick(){
+  let s=Math.max(0,Math.floor((new Date('2027-01-23T00:00:00+05:30')-Date.now())/1000));
+  $('count').innerHTML=[['Days',s/86400],['Hours',s/3600%24],['Minutes',s/60%60],['Seconds',s%60]]
+    .map(([n,v])=>`<p><b>${Math.floor(v)}</b>${n}</p>`).join('');
+}
+tick();setInterval(tick,1000);
+
+if('IntersectionObserver' in window){
+  document.documentElement.classList.add('js');
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.05});
+  document.querySelectorAll('.rise').forEach(x=>io.observe(x));
+}
+</script>
+</body>
+</html>
