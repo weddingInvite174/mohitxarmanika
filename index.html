@@ -7,7 +7,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
 <style>
 :root{--lilac:#c9a9e4;--pale:#f4eafb;--plum:#5b2161;--rose:#d96c9b;--gold:#b8903c}
-*{box-sizing:border-box;margin:0;padding:0}
+*{box-sizing:border-box;margin:0;padding:0
 body{background:linear-gradient(var(--pale),var(--lilac),var(--pale),var(--lilac));color:var(--plum);font:18px/1.8 'Tiro Devanagari Hindi',serif;text-align:center;overflow-x:hidden}
 h1,h2,.name{font-family:'Rozha One',serif;font-weight:400;line-height:1.5}
 h1,.name{font-size:clamp(2.4rem,12vw,3.8rem)}
@@ -18,8 +18,28 @@ section{max-width:520px;margin:auto;padding:52px 18px}
 #cover{position:fixed;inset:0;z-index:5;overflow:hidden;transition:opacity 1s,visibility 1s;background:var(--pale)}
 .half{position:absolute;top:0;bottom:0;width:50.5%;background:repeating-linear-gradient(90deg,#b993da,#dcc3f0 40px,#b993da 80px);transition:transform 1.6s ease .7s}
 .l{left:0;border-right:3px solid var(--gold)}.r{right:0;border-left:3px solid var(--gold)}
-#om{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;font-size:1.4rem}
-#om b{font-size:6rem;color:var(--gold)}
+#om{
+  position:absolute;
+  inset:0;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  font-size:1.4rem;
+  animation:omDisappear 0.8s ease 1.5s forwards;
+  pointer-events:none;
+}
+
+#om b{
+  font-size:6rem;
+  color:var(--gold);
+}
+
+@keyframes omDisappear{
+  to{
+    opacity:0;
+    visibility:hidden;
+  }
+}
 #tie{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;transition:opacity .7s}
 #tie button{border:0;background:none;color:var(--plum);font:1.2rem 'Tiro Devanagari Hindi',serif;cursor:pointer;animation:pulse 1.6s infinite}
 .open #tie{opacity:0;pointer-events:none}
